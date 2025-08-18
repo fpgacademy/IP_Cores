@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+ <component
+   name="sdram_32mb"
+   file="memory/SDRAM/sdram_32mb_hw.tcl"
+   displayName="SDRAM (32MB) for DE-series Boards"
+   version="23.1"
+   description="SDRAM (32MB) for DE-series Boards"
+   tags="AUTHORSHIP=FPGAcademy"
+   categories="FPGAcademy/Memory"
+   factory="TclModuleFactory">
+  <tag2 key="ANALYZE_HDL" value="false" />
+  <tag2 key="COMPONENT_EDITABLE" value="false" />
+  <tag2 key="COMPONENT_HIDE_FROM_SOPC" value="true" />
+  <tag2 key="COMPOSITION_CALLBACK" value="compose" />
+  <tag2 key="INSTANTIATE_IN_SYSTEM_MODULE" value="true" />
+  <tag2 key="TCL_PACKAGE_VERSION" value="13.1" />
+  <tag2 key="VALIDATION_CALLBACK" value="validate" />
+ </component>
+ <component
+   name="sdram_64mb"
+   file="memory/SDRAM/sdram_64mb_hw.tcl"
+   displayName="SDRAM (64MB) for DE-series Boards"
+   version="23.1"
+   description="SDRAM (64MB) for DE-series Boards"
+   tags="AUTHORSHIP=FPGAcademy"
+   categories="FPGAcademy/Memory"
+   factory="TclModuleFactory">
+  <tag2 key="ANALYZE_HDL" value="false" />
+  <tag2 key="COMPONENT_EDITABLE" value="false" />
+  <tag2 key="COMPONENT_HIDE_FROM_SOPC" value="true" />
+  <tag2 key="COMPOSITION_CALLBACK" value="compose" />
+  <tag2 key="INSTANTIATE_IN_SYSTEM_MODULE" value="true" />
+  <tag2 key="TCL_PACKAGE_VERSION" value="13.1" />
+  <tag2 key="VALIDATION_CALLBACK" value="validate" />
+ </component>
+ <component
+   name="sdram_128mb"
+   file="memory/SDRAM/sdram_128mb_hw.tcl"
+   displayName="SDRAM (128MB) for DE-series Boards"
+   version="23.1"
+   description="SDRAM (128MB) for DE-series Boards"
+   tags="AUTHORSHIP=FPGAcademy"
+   categories="FPGAcademy/Memory"
+   factory="TclModuleFactory">
+  <tag2 key="ANALYZE_HDL" value="false" />
+  <tag2 key="COMPONENT_EDITABLE" value="false" />
+  <tag2 key="COMPONENT_HIDE_FROM_SOPC" value="true" />
+  <tag2 key="COMPOSITION_CALLBACK" value="compose" />
+  <tag2 key="INSTANTIATE_IN_SYSTEM_MODULE" value="true" />
+  <tag2 key="TCL_PACKAGE_VERSION" value="13.1" />
+  <tag2 key="VALIDATION_CALLBACK" value="validate" />
+ </component>
+</library>
+
