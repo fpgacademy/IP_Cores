@@ -80,7 +80,7 @@ set_parameter_property board GROUP "Device and Mode"
 set_parameter_property board UNITS None
 set_parameter_property board AFFECTS_ELABORATION true
 set_parameter_property board AFFECTS_GENERATION true
-set_parameter_property board ALLOWED_RANGES {"DE10-Standard" "DE10-Lite" "DE10-Nano" "DE0-CV" "DE1-SoC" "DE2-115" "DE2i-150"}
+set_parameter_property board ALLOWED_RANGES {"DE10-Standard" "DE10-Lite" "DE10-Nano" "DE0-CV" "DE1-SoC" "DE2-115" "DE2i-150" "DE23-Lite" "DE25-Standard"}
 set_parameter_property board VISIBLE true
 set_parameter_property board ENABLED true
 
@@ -193,7 +193,7 @@ proc validate {} {
 	} else {
 		set_parameter_property resolution ENABLED true
 		set converted_to_msg ""
-		if { ($board == "DE10-Standard") || ($board == "DE10-Nano") || ($board == "DE1-SoC") || ($board == "DE2-115") || ($board == "DE2i-150") } {
+		if { ($board == "DE10-Standard") || ($board == "DE10-Nano") || ($board == "DE1-SoC") || ($board == "DE2-115") || ($board == "DE2i-150") || ($board == "DE23-Lite") || ($board == "DE25-Standard") } {
 			set converted_to_msg " converted to 8 (bits) per color plane"
 		} elseif { ($board == "DE10-Lite") || ($board == "DE0-CV") } {
 			set converted_to_msg " converted to 4 (bits) per color plane"
@@ -297,7 +297,7 @@ proc elaborate {} {
 		add_interface_port external_interface VGA_G export Output 8
 		add_interface_port external_interface VGA_B export Output 8
 	} else {
-		if { ($board == "DE10-Standard") || ($board == "DE10-Nano") || ($board == "DE1-SoC") || ($board == "DE2-115") || ($board == "DE2i-150") } {
+		if { ($board == "DE10-Standard") || ($board == "DE10-Nano") || ($board == "DE1-SoC") || ($board == "DE2-115") || ($board == "DE2i-150") || ($board == "DE23-Lite") || ($board == "DE25-Standard") } {
 			add_interface_port external_interface VGA_BLANK export Output 1
 			add_interface_port external_interface VGA_SYNC export Output 1
 			add_interface_port external_interface VGA_R export Output 8
@@ -375,7 +375,7 @@ proc generate {} {
 		set B_UI "B_UI:9"
 		set B_LI "B_LI:2"
 	} else {
-		if { ($board == "DE10-Standard") || ($board == "DE10-Nano") || ($board == "DE1-SoC") || ($board == "DE2-115") || ($board == "DE2i-150") } {
+		if { ($board == "DE10-Standard") || ($board == "DE10-Nano") || ($board == "DE1-SoC") || ($board == "DE2-115") || ($board == "DE2i-150") || ($board == "DE23-Lite") || ($board == "DE25-Standard") } {
 			set colour_bits "CW:7"
 			
 			set R_UI "R_UI:29"
