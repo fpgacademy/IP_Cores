@@ -68,5 +68,22 @@
   <tag2 key="TCL_PACKAGE_VERSION" value="13.1" />
   <tag2 key="VALIDATION_CALLBACK" value="validate" />
  </component>
+ <component
+   name="core_sdram_axi4_128mb"
+   file="memory/core_sdram_axi4_128mb/core_sdram_axi4_128mb_hw.tcl"
+   displayName="SDRAM (128MB) from OpenCores"
+   version="1.0"
+   description="SDRAM (128MB) from OpenCores"
+   tags="AUTHORSHIP=FPGAcademy"
+   categories="FPGAcademy/Memory"
+   factory="TclModuleFactory">
+  <tag2 key="ANALYZE_HDL" value="false" />
+  <tag2 key="COMPONENT_EDITABLE" value="false" />
+  <tag2 key="COMPONENT_HIDE_FROM_SOPC" value="true" />
+  <tag2 key="COMPOSITION_CALLBACK" value="compose" />
+  <tag2 key="INSTANTIATE_IN_SYSTEM_MODULE" value="true" />
+  <tag2 key="TCL_PACKAGE_VERSION" value="13.1" />
+  <tag2 key="VALIDATION_CALLBACK" value="validate" />
+ </component>
 </library>
 

@@ -179,6 +179,16 @@ set_parameter_property AGILEX3_boards ALLOWED_RANGES {"DE25-Standard"}
 set_parameter_property AGILEX3_boards VISIBLE true
 set_parameter_property AGILEX3_boards ENABLED true
 
+add_parameter AGILEX5_boards string "DE25-Nano"
+set_parameter_property AGILEX3_boards DISPLAY_NAME "DE-Series Board"
+set_parameter_property AGILEX3_boards GROUP "Settings"
+set_parameter_property AGILEX3_boards UNITS None
+set_parameter_property AGILEX3_boards AFFECTS_ELABORATION true
+set_parameter_property AGILEX3_boards AFFECTS_GENERATION true
+set_parameter_property AGILEX3_boards ALLOWED_RANGES {"DE25-Nano"}
+set_parameter_property AGILEX3_boards VISIBLE true
+set_parameter_property AGILEX3_boards ENABLED true
+
 #add_parameter SIII_boards string "DE3"
 #set_parameter_property SIII_boards DISPLAY_NAME "DE-Series Board"
 #set_parameter_property SIII_boards GROUP "Settings"

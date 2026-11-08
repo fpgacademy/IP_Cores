@@ -87,7 +87,7 @@ set_parameter_property board DISPLAY_NAME "DE-Series Board"
 set_parameter_property board UNITS None
 set_parameter_property board AFFECTS_ELABORATION true
 set_parameter_property board AFFECTS_GENERATION true
-set_parameter_property board ALLOWED_RANGES {"DE10-Standard" "DE25-Standard" "DE10-Nano" "DE10-Lite" "DE1-SoC" "DE0-Nano" "DE0-Nano-SoC" "DE23-Lite"}
+set_parameter_property board ALLOWED_RANGES {"DE10-Standard" "DE25-Standard" "DE25-Nano" "DE10-Nano" "DE10-Lite" "DE1-SoC" "DE0-Nano" "DE0-Nano-SoC" "DE23-Lite"}
 set_parameter_property board VISIBLE true
 set_parameter_property board ENABLED true
 set_parameter_property board HDL_PARAMETER true
@@ -258,7 +258,7 @@ proc validate {} {
     }
     
     # sclk setting
-    if {[string equal $board "DE0-Nano-SoC"] || [string equal $board "DE1-SoC"] || [string equal $board "DE10-Standard"] || [string equal $board "DE25-Standard"] || [string equal $board "DE10-Nano"] || [string equal $board "DE23-Lite"]} {
+    if {[string equal $board "DE0-Nano-SoC"] || [string equal $board "DE1-SoC"] || [string equal $board "DE10-Standard"] || [string equal $board "DE25-Standard"] || [string equal $board "DE25-Nano"] || [string equal $board "DE10-Nano"] || [string equal $board "DE23-Lite"]} {
         set_parameter_property sclk_freq ALLOWED_RANGES 0.01:20.0
     } elseif {[string equal $board "DE10-Lite"]} {
         set_parameter_property sclk_freq ENABLED false
